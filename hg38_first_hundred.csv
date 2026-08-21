@@ -1,0 +1,51 @@
+Type	Name	GeneSymbol	ClinicalSignificance	ClinSigSimple	Chromosome	Start	Stop	ReviewStatus	PositionVCF	ReferenceAlleleVCF	AlternateAlleleVCF
+Indel	NM_014855.3(AP5Z1):c.80_83delinsTGCTGTAAACTGTAACTGTAAA (p.Arg27_Ile28delinsLeuLeuTer)	AP5Z1	Pathogenic/Likely pathogenic	1	7	4781213	4781216	criteria provided, multiple submitters, no conflicts	4781213	GGAT	TGCTGTAAACTGTAACTGTAAA
+Deletion	NM_014855.3(AP5Z1):c.1413_1426del (p.Leu473fs)	AP5Z1	Pathogenic	1	7	4787730	4787743	no assertion criteria provided	4787729	GCTGCTGGACCTGCC	G
+single nucleotide variant	NM_014630.3(ZNF592):c.3136G>A (p.Gly1046Arg)	ZNF592	Uncertain significance	0	15	84799209	84799209	no assertion criteria provided	84799209	G	A
+single nucleotide variant	NM_017547.4(FOXRED1):c.694C>T (p.Gln232Ter)	FOXRED1	Pathogenic	1	11	126275389	126275389	criteria provided, multiple submitters, no conflicts	126275389	C	T
+single nucleotide variant	NM_017547.4(FOXRED1):c.1289A>G (p.Asn430Ser)	FOXRED1	Likely pathogenic	1	11	126277517	126277517	criteria provided, single submitter	126277517	A	G
+single nucleotide variant	NM_025152.3(NUBPL):c.166G>A (p.Gly56Arg)	NUBPL	Conflicting classifications of pathogenicity	1	14	31562125	31562125	criteria provided, conflicting classifications	31562125	G	A
+single nucleotide variant	NM_000410.4(HFE):c.845G>A (p.Cys282Tyr)	HFE	Pathogenic/Pathogenic, low penetrance; risk factor	1	6	26092913	26092913	criteria provided, multiple submitters, no conflicts	26092913	G	A
+single nucleotide variant	NM_000410.4(HFE):c.187C>G (p.His63Asp)	HFE	Conflicting classifications of pathogenicity; other	1	6	26090951	26090951	criteria provided, conflicting classifications	26090951	C	G
+single nucleotide variant	NM_000410.4(HFE):c.193A>T (p.Ser65Cys)	HFE	Conflicting classifications of pathogenicity	1	6	26090957	26090957	criteria provided, conflicting classifications	26090957	A	T
+single nucleotide variant	NM_000410.4(HFE):c.314T>C (p.Ile105Thr)	HFE	Uncertain significance	1	6	26091078	26091078	criteria provided, single submitter	26091078	T	C
+single nucleotide variant	NM_000410.4(HFE):c.277G>C (p.Gly93Arg)	HFE	Uncertain significance	1	6	26091041	26091041	criteria provided, single submitter	26091041	G	C
+single nucleotide variant	NM_000410.4(HFE):c.892+48G>A	HFE	Benign	0	6	26093008	26093008	criteria provided, single submitter	26093008	G	A
+single nucleotide variant	NM_000410.4(HFE):c.157G>A (p.Val53Met)	HFE	Uncertain significance	0	6	26090921	26090921	criteria provided, multiple submitters, no conflicts	26090921	G	A
+single nucleotide variant	NM_000410.4(HFE):c.175G>A (p.Val59Met)	HFE	Uncertain significance	0	6	26090939	26090939	criteria provided, multiple submitters, no conflicts	26090939	G	A
+single nucleotide variant	NM_000410.4(HFE):c.381A>C (p.Gln127His)	HFE	Uncertain significance	1	6	26091354	26091354	criteria provided, single submitter	26091354	A	C
+single nucleotide variant	NM_000410.4(HFE):c.989G>T (p.Arg330Met)	HFE	Pathogenic	1	6	26093215	26093215	no assertion criteria provided	26093215	G	T
+single nucleotide variant	NM_000410.4(HFE):c.848A>C (p.Gln283Pro)	HFE	Pathogenic/Likely pathogenic	1	6	26092916	26092916	criteria provided, multiple submitters, no conflicts	26092916	A	C
+single nucleotide variant	NM_020779.4(WDR35):c.25-2A>G	WDR35	Pathogenic	1	2	19989284	19989284	no assertion criteria provided	19989284	T	C
+single nucleotide variant	NM_020779.4(WDR35):c.1844A>G (p.Glu615Gly)	WDR35	Pathogenic	1	2	19945787	19945787	no assertion criteria provided	19945787	T	C
+Deletion	NM_020779.4(WDR35):c.2858del (p.Pro953fs)	WDR35	Pathogenic	1	2	19931375	19931375	criteria provided, single submitter	19931374	AG	A
+single nucleotide variant	NM_020779.4(WDR35):c.2590G>A (p.Ala864Thr)	WDR35	Likely pathogenic	1	2	19933469	19933469	criteria provided, single submitter	19933469	C	T
+Indel	NM_001042472.3(ABHD12):c.337_338delinsTTT (p.Asp113fs)	ABHD12	Pathogenic	1	20	25323409	25323410	criteria provided, single submitter	25323409	TC	AAA
+Indel	NM_015600.4(ABHD12):c.-6898_191+7002delinsCC	ABHD12	Pathogenic	1	20	25383511	25397601	no assertion criteria provided	-1	na	na
+Duplication	NM_001042472.3(ABHD12):c.846_852dup (p.His285Ter)	ABHD12	Pathogenic	1	20	25307980	25307981	no assertion criteria provided	25307980	G	GGCTCTTA
+single nucleotide variant	NM_001042472.3(ABHD12):c.1054C>T (p.Arg352Ter)	ABHD12	Pathogenic	1	20	25302322	25302322	criteria provided, multiple submitters, no conflicts	25302322	G	A
+single nucleotide variant	NM_144631.6(ZNF513):c.1015T>C (p.Cys339Arg)	ZNF513	Conflicting classifications of pathogenicity	1	2	27378156	27378156	criteria provided, conflicting classifications	27378156	A	G
+Microsatellite	NM_138413.4(HOGA1):c.938AGG[2] (p.Glu315del)	HOGA1	Pathogenic/Likely pathogenic	1	10	97611612	97611614	criteria provided, multiple submitters, no conflicts	97611611	TGAG	T
+single nucleotide variant	NM_138413.4(HOGA1):c.860G>T (p.Gly287Val)	HOGA1	Pathogenic	1	10	97611535	97611535	criteria provided, multiple submitters, no conflicts	97611535	G	T
+single nucleotide variant	NM_138413.4(HOGA1):c.289C>T (p.Arg97Cys)	HOGA1	Pathogenic/Likely pathogenic	1	10	97598852	97598852	criteria provided, multiple submitters, no conflicts	97598852	C	T
+single nucleotide variant	NM_138413.4(HOGA1):c.700+4G>T	HOGA1	Pathogenic	1	10	97600167	97600167	no assertion criteria provided	97600167	G	T
+single nucleotide variant	NM_138413.4(HOGA1):c.209G>C (p.Arg70Pro)	HOGA1	Pathogenic/Likely pathogenic	1	10	97584912	97584912	criteria provided, multiple submitters, no conflicts	97584912	G	C
+single nucleotide variant	NM_138413.4(HOGA1):c.769T>G (p.Cys257Gly)	HOGA1	Pathogenic/Likely pathogenic	1	10	97601925	97601925	criteria provided, multiple submitters, no conflicts	97601925	T	G
+single nucleotide variant	NM_001201543.2(FAM161A):c.685C>T (p.Arg229Ter)	FAM161A	Pathogenic	1	2	61840319	61840319	criteria provided, multiple submitters, no conflicts	61840319	G	A
+single nucleotide variant	NM_001201543.2(FAM161A):c.1309A>T (p.Arg437Ter)	FAM161A	Pathogenic	1	2	61839695	61839695	criteria provided, multiple submitters, no conflicts	61839695	T	A
+Deletion	NM_001201543.2(FAM161A):c.1355_1356del (p.Thr452fs)	FAM161A	Pathogenic	1	2	61839648	61839649	criteria provided, multiple submitters, no conflicts	61839647	CTG	C
+single nucleotide variant	NM_001201543.2(FAM161A):c.1567C>T (p.Arg523Ter)	FAM161A	Pathogenic	1	2	61839437	61839437	criteria provided, multiple submitters, no conflicts	61839437	G	A
+single nucleotide variant	NM_001201543.2(FAM161A):c.1786C>T (p.Arg596Ter)	FAM161A	Pathogenic	1	2	61836075	61836075	criteria provided, multiple submitters, no conflicts	61836075	G	A
+Deletion	NM_001083961.2(WDR62):c.4205_4208del (p.Val1402fs)	WDR62	Pathogenic	1	19	36104569	36104572	no assertion criteria provided	36104568	GTGCC	G
+single nucleotide variant	NM_001083961.2(WDR62):c.1576G>A (p.Glu526Lys)	WDR62	Uncertain significance	1	19	36084678	36084678	criteria provided, multiple submitters, no conflicts	36084678	G	A
+single nucleotide variant	NM_001083961.2(WDR62):c.671G>C (p.Trp224Ser)	WDR62	Pathogenic	1	19	36067415	36067415	no assertion criteria provided	36067415	G	C
+single nucleotide variant	NM_001083961.2(WDR62):c.1408C>T (p.Gln470Ter)	WDR62	Pathogenic	1	19	36083099	36083099	no assertion criteria provided	36083099	C	T
+Deletion	NM_001083961.2(WDR62):c.3839_3855del (p.Gly1280fs)	WDR62	Pathogenic	1	19	36103666	36103682	no assertion criteria provided	36103665	GGGCCAAGAGCCTGCCCT	G
+single nucleotide variant	NM_015910.7(WDPCP):c.76-1G>T	WDPCP	Pathogenic	1	2	63492941	63492941	no assertion criteria provided	63492941	C	A
+single nucleotide variant	NM_015910.7(WDPCP):c.624G>C (p.Leu208Phe)	WDPCP	risk factor	0	2	63437430	63437430	no assertion criteria provided	63437430	C	G
+single nucleotide variant	NM_015910.7(WDPCP):c.164G>A (p.Arg55Lys)	WDPCP	risk factor	0	2	63487491	63487491	no assertion criteria provided	63487491	C	T
+single nucleotide variant	NM_001199107.2(TBC1D24):c.439G>C (p.Asp147His)	TBC1D24	Pathogenic	1	16	2496587	2496587	criteria provided, multiple submitters, no conflicts	2496587	G	C
+single nucleotide variant	NM_001199107.2(TBC1D24):c.1544C>T (p.Ala515Val)	TBC1D24	Conflicting classifications of pathogenicity	1	16	2500822	2500822	criteria provided, conflicting classifications	2500822	C	T
+single nucleotide variant	NM_001199107.2(TBC1D24):c.751T>C (p.Phe251Leu)	TBC1D24	Pathogenic	1	16	2496899	2496899	no assertion criteria provided	2496899	T	C
+single nucleotide variant	NM_022098.4(XPNPEP3):c.1357G>T (p.Gly453Cys)	XPNPEP3	Pathogenic	1	22	40924482	40924482	criteria provided, single submitter	40924482	G	T
+Deletion	NM_022098.4(XPNPEP3):c.931_934del (p.Asn311fs)	XPNPEP3	Pathogenic	1	22	40909195	40909198	no assertion criteria provided	40909194	TCAAA	T

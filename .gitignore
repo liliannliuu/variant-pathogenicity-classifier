@@ -1,5 +1,6 @@
 venv/
 .env
-data/
+data/*
+!data/labeled_variants.csv
 .ipynb_checkpoints/
 __pycache__/
